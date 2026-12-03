@@ -40,6 +40,10 @@ nhánh gốc ← phase/<slug> ← ticket/<slug>/T01, T02, ...
 
 Review là bước duy nhất làm mỗi ticket chậm hơn (thêm vài phút, thêm một vòng sửa nếu bị trả lại). Reviewer chạy nền nên không chặn các ticket độc lập. QA và merge tính theo phase, không theo ticket. Đặt `complexity: simple` chỉ cho thay đổi cơ học vì nó bỏ qua review.
 
+## Văn phong
+
+Tin nhắn, câu hỏi, file kế hoạch, commit message và báo cáo của subagent đều viết theo [`references/writing-style.md`](references/writing-style.md): kết quả trước, không câu xã giao, không thổi phồng, không in đậm hay emoji để trang trí. Bộ quy tắc phỏng theo [blader/humanizer](https://github.com/blader/humanizer) và có ví dụ tiếng Việt. Muốn đổi giọng văn cho cả plugin thì sửa file này; các agent có bản rút gọn riêng ở mục "Văn phong của báo cáo".
+
 ## Yêu cầu
 
 - Dự án là một git repo.
@@ -135,6 +139,8 @@ agents/
   ticket-worker.md
   ticket-reviewer.md
   phase-qa.md
+references/
+  writing-style.md    quy tắc văn phong cho mọi văn bản plugin viết ra
 scripts/
   phase-state.mjs     tính trạng thái phase/ticket từ git, so chồng chéo giữa các phase,
                       khoá hàng đợi merge, kiểm tra .gitignore

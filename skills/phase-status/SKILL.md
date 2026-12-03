@@ -21,7 +21,7 @@ Skill này **chỉ đọc**: không sửa file, không chạy lệnh git làm th
    - Không có tên phase: lệnh liệt kê mọi phase kèm số ticket đã xong.
    - Có tên phase: lệnh in bảng ticket. Thêm `--json` nếu cần chi tiết hơn (worktree, số commit, câu hỏi đang chờ).
 
-2. Trả lời người dùng, ngắn gọn, bằng ngôn ngữ họ dùng:
+2. Trả lời người dùng, ngắn gọn, bằng ngôn ngữ họ dùng, theo quy tắc văn phong ở `${CLAUDE_PLUGIN_ROOT}/references/writing-style.md` (tức `../../references/writing-style.md` tính từ thư mục của skill này):
    - Câu đầu: tiến độ (ví dụ "Phase `x`: 4/7 ticket xong").
    - Ticket đang làm. Nếu không có phiên `/phase-workflow:start-phase` nào đang chạy, đây là ticket bị dừng giữa chừng: `/phase-workflow:start-phase` sẽ tiếp tục chúng.
    - Ticket bị chặn: lý do và câu hỏi đang chờ người dùng trả lời.

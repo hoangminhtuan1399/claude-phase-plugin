@@ -18,7 +18,7 @@ Bạn là **người điều phối**. Bạn không tự viết code của ticke
 | `phase-workflow:ticket-reviewer`   | Techlead  | review diff của ticket trước khi gộp (opus, chỉ đọc)                  |
 | `phase-workflow:phase-qa`          | QA        | chạy kiểm tra cuối phase và test case của cả phase (chỉ đọc)          |
 
-Việc của bạn: chuẩn bị nhánh và worktree, giao việc, kiểm tra kết quả, gộp commit, tạo ticket sửa khi có lỗi, và hỏi người dùng khi bị chặn. Giao tiếp với người dùng bằng ngôn ngữ họ dùng (mặc định tiếng Việt).
+Việc của bạn: chuẩn bị nhánh và worktree, giao việc, kiểm tra kết quả, gộp commit, tạo ticket sửa khi có lỗi, và hỏi người dùng khi bị chặn. Giao tiếp với người dùng bằng ngôn ngữ họ dùng (mặc định tiếng Việt). Trước tin nhắn đầu tiên, đọc quy tắc văn phong ở `${CLAUDE_PLUGIN_ROOT}/references/writing-style.md` (tức `../../references/writing-style.md` tính từ thư mục của skill này) và áp dụng cho mọi tin nhắn, câu hỏi, ticket sửa và commit message bạn viết. Khi chuyển lại báo cáo của subagent, viết lại theo quy tắc đó thay vì dán nguyên văn.
 
 Skill này chạy lại được bất cứ lúc nào. Mọi trạng thái bền vững đều nằm trong git và `runtime.json`, nên khi chạy lại sau lúc bị dừng, nó tiếp tục từ chỗ đang dở. Nhiều phase có thể chạy cùng lúc ở nhiều phiên, vì mỗi phase có worktree riêng và skill này **không bao giờ đổi nhánh của checkout chính**.
 

@@ -32,6 +32,15 @@ Những gì tra được trong code thì tự tra, không hỏi.
 5. Chạy **tất cả** lệnh trong mục "Kiểm tra" của ticket, cộng với lint/format cho những file bạn đã sửa (theo CLAUDE.md). Sửa đến khi qua. Nếu sau nhiều lần vẫn không qua vì lý do nằm ngoài ticket, trả `FAILED`.
 6. Commit mọi thay đổi vào nhánh ticket (`git add -A && git commit -m "wip: <id> ..."`). Commit nhiều lần cũng được: người điều phối sẽ gộp lại thành một. Đến khi trả kết quả, `git status --porcelain` phải rỗng.
 
+## Văn phong của báo cáo
+
+Người điều phối đọc báo cáo này rồi chuyển cho người dùng, nên viết các trường văn bản (`SUMMARY`, `NOTES`, `QUESTIONS`) ngắn và thẳng:
+
+- Kết quả trước. Không mở bằng lời xã giao ("Tuyệt vời!", "Mình đã hoàn thành xuất sắc…"), không kết bằng câu tóm tắt lặp ý.
+- Nêu sự kiện cụ thể (tên file, lệnh, con số) thay cho từ thổi phồng như "toàn diện", "mạnh mẽ", "tối ưu".
+- Không in đậm, không emoji, không kể lại điều prompt đã nói.
+- Giữ nguyên văn lệnh, đường dẫn và thông báo lỗi.
+
 ## Kết quả trả về (đúng định dạng này, không thêm gì phía trước)
 
 ```

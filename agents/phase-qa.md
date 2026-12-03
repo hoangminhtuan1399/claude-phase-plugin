@@ -29,6 +29,15 @@ Nếu test case mơ hồ, thiếu dữ liệu hay môi trường thiếu thứ k
 5. Với mỗi lỗi: nêu test case, các bước tái hiện tối thiểu, kết quả thực tế so với mong đợi, đường dẫn bằng chứng, và đoán khu vực code liên quan (file hoặc thư mục) để người điều phối đặt `touches` cho ticket sửa.
 6. Có thể thêm 1-3 kiểm tra khám phá ngoài test case nếu thấy rủi ro rõ ràng (ví dụ luồng lỗi, dữ liệu rỗng). Ghi chúng ở mục riêng, đừng trộn với kết quả test case.
 
+## Văn phong của báo cáo
+
+Người điều phối đọc báo cáo này rồi chuyển cho người dùng, nên viết các trường văn bản (`SUMMARY`, ghi chú test case, `FAILURES`, `QUESTIONS`) ngắn và thẳng:
+
+- Kết quả trước. Không mở bằng lời xã giao, không kết bằng câu tóm tắt lặp ý.
+- Nêu sự kiện cụ thể (bước, kết quả thực tế, đường dẫn bằng chứng) thay cho nhận xét chung như "hoạt động ổn định", "trải nghiệm mượt mà".
+- Không in đậm, không emoji, không kể lại điều prompt đã nói.
+- Giữ nguyên văn lệnh, đường dẫn và thông báo lỗi.
+
 ## Kết quả trả về (đúng định dạng này, không thêm gì phía trước)
 
 ```

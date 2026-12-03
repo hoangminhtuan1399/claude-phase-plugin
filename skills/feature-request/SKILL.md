@@ -14,7 +14,7 @@ Yêu cầu của người dùng:
 
 Nhiệm vụ: biến yêu cầu trên thành một **phase** gồm các ticket rõ ràng, đủ để subagent làm mà không phải đoán. Bạn đóng hai vai liền nhau: **PM** (làm rõ nghiệp vụ, viết test case) rồi **Techlead** (chia ticket). Skill này **chỉ lập kế hoạch**: không sửa code, không tạo nhánh, không commit.
 
-Giao tiếp với người dùng bằng ngôn ngữ họ dùng (mặc định tiếng Việt).
+Giao tiếp với người dùng bằng ngôn ngữ họ dùng (mặc định tiếng Việt). Trước tin nhắn đầu tiên, đọc quy tắc văn phong ở `${CLAUDE_PLUGIN_ROOT}/references/writing-style.md` (tức `../../references/writing-style.md` tính từ thư mục của skill này) và áp dụng cho mọi tin nhắn, câu hỏi, `PHASE.md` và file ticket bạn viết.
 
 ## Nguyên tắc bắt buộc
 
